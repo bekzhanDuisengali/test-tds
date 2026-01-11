@@ -1,0 +1,5 @@
+{
+  "name": "User Management Dashboard",
+  "description": "A comprehensive user management application featuring list view, adding, editing, and deleting users with form validation and state management.",
+  "requestFramePermissions": []
+}
